@@ -1,0 +1,13 @@
+node_modules/
+backend/dist/
+backend/coverage/
+android/.gradle/
+android/local.properties
+android/**/build/
+.env
+.env.*
+!.env.example
+*.iml
+.idea/
+.DS_Store
+*.log
